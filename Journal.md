@@ -6,3 +6,4 @@
 | 03/03/2022 | First working version                                                        |
 | 03/06/2022 | Porting to WPF because of Visual Studio bugs with the Windows Forms designer |
 | 06/05/2022 | Wiki translation                                                             |
+| 07/06/2022 | Recreating the repository                                                    |

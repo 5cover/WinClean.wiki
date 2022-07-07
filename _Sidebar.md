@@ -1,4 +1,4 @@
-| [![en-US](https://github.com/5cover/WinClean/wiki/flag.png)](https://github.com/5cover/WinClean/wiki/Home) | [![fr-FR](https://github.com/5cover/WinClean/wiki/locale/fr-FR/flag.png)](https://github.com/5cover/WinClean/wiki/Home-FR-fr) |
+﻿| [🇺🇸](https://github.com/5cover/WinClean/wiki/Home) | [🇫🇷](https://github.com/5cover/WinClean/wiki/Home-FR-fr) |
 | - | - |
 
 ## [Home](https://github.com/5cover/WinClean/wiki/Home)
