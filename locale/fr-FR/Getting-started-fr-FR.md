@@ -23,17 +23,11 @@ En cliquant sur le bouton *Ajouter des scripts*, vous pouvez ajouter des scripts
 
 ## 2. Exécuter des scripts
 
-Pour exécuter les scripts sélectionnez, cliquez sur *Exécuter les scripts* dans la fenêtre principale. Vous devriez alors voir cet avertissement :
-
-![Avertissement sur l'exécution du script](locale/fr-FR/img/WarningDialog.png)
-
-C'est pour s'assurer que vous savez ce que vous faites. Lorsque vous êtes prêt, cochez la case de vérification et cliquez sur *Continuer*.
-
-Ensuite, vous êtes invité à créer un point de restauration :
+Tout d'abord, vous êtes invité à créer un point de restauration :
 
 ![Invite de point de restauration](locale/fr-FR/img/SystemRestorePoint.png)
 
-Cliquez sur *Oui* pour créer un point de restauration. Cela vous permettra de restaurer la plupart des modifications qui sont sur le point d'être apportées ultérieurement au système.
+Créer un point de restauration vous permettra de restaurer la plupart des modifications qui sont sur le point d'être apportées ultérieurement au système.
 
 Maintenant, les scripts que vous avez sélectionnés auparavant sont en cours d'exécution. Cela peut prendre beaucoup de temps. Faites une pause, asseyez-vous et détendez-vous pendant que WinClean fait tout le travail.
 Vous pouvez cocher la case de vérification pour redémarrer automatiquement votre ordinateur lorsque l'opération est terminée.

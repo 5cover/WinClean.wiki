@@ -24,17 +24,11 @@ By clicking on the *Add Script* button, you can add custom scripts (advanced use
 
 ## 2. Executing scripts
 
-To run the scripts, click on *Execute Scripts* on the main window. You should then see this warning:
-
-![Warning on script execution](img/WarningDialog.png)
-
-This is to assert that you know what you're doing. When you're ready, check the verification checkbox and click on *Continue*.
-
-Next, you're prompted to create a restore point:
+Firstly, you're prompted to create a restore point:
 
 ![Restore point prompt](img/SystemRestorePoint.png)
 
-Click *Yes* to create a restore point. This will allow you to restore most of the changes that are about to be made on the system later on.
+Creating a restore point will allow you to restore most of the changes that are about to be made on the system later on.
 
 Now the scripts you selected before are executing. It may take a long time. Take a break, sit back and relax while WinClean does all the work.
 You can check the verification check box to reboot your computer automatically when the operation is complete.
