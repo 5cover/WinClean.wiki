@@ -19,7 +19,7 @@ Le code de script et les métadonnées sont stockés dans des fichiers XML. WinC
   <!-- Choose one -->
   <Category>Maintenance/Debloat/Customization</Category>
   <!-- Choose one -->
-  <Advised>Yes/No/Limited</Advised>
+  <Recommended>Yes/No/Limited</Recommended>
   <!-- Choose one -->
   <Extension>.cmd/.bat/.reg/.ps1</Extension>
   <!-- Choose one -->
