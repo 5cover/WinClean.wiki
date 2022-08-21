@@ -1,0 +1,8 @@
+| Package | Usage | Scope | Removal strategy
+| - | - | - | - |
+| [CsvHelper](https://www.nuget.org/packages/CsvHelper) | CSV file logging | [Logger.cs](https://github.com/5cover/WinClean/blob/master/Presentation/Logger.cs) | Write CSV files manuallly
+| [Extended.Wpf.Toolkit](https://www.nuget.org/packages/Extended.Wpf.Toolkit) | Misc WPF controls | [Presentation layer](https://github.com/5cover/WinClean/tree/master/Presentation) | Implement controls manually
+| [Octokit](https://www.nuget.org/packages/Octokit) | GitHub API | [SourceControlClient.cs](https://github.com/5cover/WinClean/blob/master/BusinessLogic/SourceControlClient.cs) | Parse JSON output of GitHub API manually
+| [Ookii.Dialogs.Wpf](https://www.nuget.org/packages/Ookii.Dialogs.Wpf) | Task dialog and folder browser dialog | [Presentation layer](https://github.com/5cover/WinClean/tree/master/Presentation) | Use P/Invokes for task dialogs and folder browser dialog
+| [System.Management](https://www.nuget.org/packages/System.Management) | Restore point API | [RestorePoint.cs](https://github.com/5cover/WinClean/blob/master/DataAccess/RestorePoint.cs) | P/Invoke the volume shadow copy API
+| [WinCopies.WindowsAPICodePack.Shell](https://www.nuget.org/packages/WinCopies.WindowsAPICodePack.Shell) | Shell API for retrieving file properties | [ShellFile.cs](https://github.com/5cover/WinClean/blob/master/DataAccess/ShellFile.cs) | P/Invoke shell API functions
