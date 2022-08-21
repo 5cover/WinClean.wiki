@@ -21,7 +21,7 @@ Le code de script et les métadonnées sont stockés dans des fichiers XML. WinC
   <!-- Choose one -->
   <Recommended>Yes/No/Limited</Recommended>
   <!-- Choose one -->
-  <Host>.cmd/.bat/.reg/.ps1</Host>
+  <Host>Cmd/PowerShell/Regedit</Host>
   <!-- Choose one -->
   <Impact>Ergonomics/FreeStorageSpace/MemoryUsage/NetworkUsage/Privacy/Performance/ShutdownTime/StartupTime/StorageSpeed/Visuals</Impact>
   <Code>Code</Code>
