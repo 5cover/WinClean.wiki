@@ -10,14 +10,12 @@ Scripts can be scheduled for execution from WinClean's interface.
 
 Script code and metadata are stored in XML files. WinClean deseralizes them. Here's the expected XML structure:
 ```xml
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Script>
-  <Name>
-    <lcid127>EnglishName</lcid127>
-  </Name>
-  <Description>
-    <lcid127>EnglishDescription</lcid127>
-  </Description>
+  <Name>EnglishName</Name>
+  <Name xml:lang="fr">FrenchName</Name>
+  <Description>EnglishDescription</Description>
+  <Description xml:lang="fr">FrenchDescription</Description>
   <!-- Choose one -->
   <Advised>Yes/No/Limited</Advised>
   <!-- Choose one -->
@@ -29,6 +27,7 @@ Script code and metadata are stored in XML files. WinClean deseralizes them. Her
 ```
 
 The expected encoding is `UTF-8`.
+The expected value of the ``xml:lang`` attribute is a BCP-47 language tag.
 
 
 
