@@ -10,20 +10,16 @@ Les scripts peuvent être sélectionnés pour être exécutés à partir de l'in
 
 Le code de script et les métadonnées sont stockés dans des fichiers XML. WinClean les déséralise. Voici la structure XML attendue :
 ```xml
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Script>
-  <Name>
-    <lcid127>EnglishName</lcid127>
-	<lcid12>FrenchName</lcid12>
-  </Name>
-  <Description>
-    <lcid127>EnglishDescription</lcid127>
-	<lcid12>FrenchDescription</lcid12>
-  </Description>
+  <Name>EnglishName</Name>
+  <Name xml:lang="fr">FrenchName</Name>
+  <Description>EnglishDescription</Description>
+  <Description xml:lang="fr">FrenchDescription</Description>
   <!-- Choose one -->
   <Advised>Yes/No/Limited</Advised>
   <!-- Choose one -->
-  <Host>Cmd/PowerShell/Regedit</Host>
+  <Extension>.cmd/.bat/.reg/.ps1</Extension>
   <!-- Choose one -->
   <Impact>Ergonomics/FreeStorageSpace/MemoryUsage/NetworkUsage/Privacy/Performance/ShutdownTime/StartupTime/StorageSpeed/Visuals</Impact>
   <Code>Code</Code>
