@@ -19,7 +19,7 @@ Script code and metadata are stored in XML files. WinClean deseralizes them. Her
   <!-- Choose one -->
   <Category>Maintenance/Debloat/Customization</Category>
   <!-- Choose one -->
-  <Advised>Yes/No/Limited</Advised>
+  <Recommended>Yes/No/Limited</Recommended>
   <!-- Choose one -->
   <Extension>.cmd/.bat/.reg/.ps1</Extension>
   <!-- Choose one -->
