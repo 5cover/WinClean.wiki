@@ -10,7 +10,7 @@ Scripts can be scheduled for execution from WinClean's interface.
 
 Script code and metadata are stored in XML files. WinClean deseralizes them. Here's the expected XML structure:
 ```xml
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Script>
   <Name>EnglishName</Name>
   <Name xml:lang="fr">FrenchName</Name>
