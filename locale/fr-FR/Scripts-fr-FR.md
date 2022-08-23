@@ -10,7 +10,7 @@ Les scripts peuvent être sélectionnés pour être exécutés à partir de l'in
 
 Le code de script et les métadonnées sont stockés dans des fichiers XML. WinClean les déséralise. Voici la structure XML attendue :
 ```xml
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Script>
   <Name>EnglishName</Name>
   <Name xml:lang="fr">FrenchName</Name>
