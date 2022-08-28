@@ -16,14 +16,10 @@ Script code and metadata are stored in XML files. WinClean deseralizes them. Her
   <Name xml:lang="fr">FrenchName</Name>
   <Description>EnglishDescription</Description>
   <Description xml:lang="fr">FrenchDescription</Description>
-  <!-- Choose one -->
   <Category>Maintenance/Debloat/Customization</Category>
-  <!-- Choose one -->
   <Recommended>Yes/No/Limited</Recommended>
-  <!-- Choose one -->
   <Host>Cmd/PowerShell/Regedit</Host>
-  <!-- Choose one -->
-  <Impact>Ergonomics/FreeStorageSpace/MemoryUsage/NetworkUsage/Privacy/Performance/ShutdownTime/StartupTime/StorageSpeed/Visuals</Impact>
+  <Impact>Ergonomics/Free storage space/Memory usage/Network usage/Privacy/Performance/Shutdown time/Startup time/Storage speed/Visuals</Impact>
   <Code>Code</Code>
 </Script>
 ```
