@@ -5,13 +5,14 @@
 
 Specification | Value
 ---|:---:
-Computer model | Acer Aspire ES 15 ES1-572-301M
-CPU            | Intel Core I3-6006U (2.0 GHz, 3MB L3 Cache)
-Graphics       | Intel HD Graphics 520, up to 2110 MB Dynamic Video Memory
-RAM            | 4GB DDR4
-Storage        | 500 GB SATA HDD, 5400 RPM, MBR partitioned
-OS             | Microsoft Windows 10 Home 64 bits OEM
-Clean install? | Yes
+Computer model   | Acer Aspire ES 15 ES1-572-301M
+CPU              | Intel Core I3-6006U (2.0 GHz, 3MB L3 Cache)
+Graphics         | Intel HD Graphics 520, up to 2110 MB Dynamic Video Memory
+RAM              | 4GB DDR4
+Storage          | 500 GB SATA HDD, 5400 RPM, MBR partitioned
+OS               | Microsoft Windows 10 Home 64 bits OEM
+Clean install?   | Yes
+WinClean version | 1.0.0
 
 ### Test results
 
