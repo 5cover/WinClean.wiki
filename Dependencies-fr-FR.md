@@ -1,0 +1,10 @@
+| Package | Usage | Portée | Stratégie de suppression
+| - | - | - | - |
+| [CsvHelper](https://www.nuget.org/packages/CsvHelper) | Journalisation en fichier CSV | [Logger.cs](https://github.com/5cover/WinClean/blob/master/Presentation/Logger.cs) | Écrire du CSV manuellement
+| [Extended.Wpf.Toolkit](https://www.nuget.org/packages/Extended.Wpf.Toolkit) | Contrôles WPF divers | [Presentation layer](https://github.com/5cover/WinClean/tree/master/Presentation) | Implémenter manuellement les contrôles
+| [Octokit](https://www.nuget.org/packages/Octokit) | API GitHub | [SourceControlClient.cs](https://github.com/5cover/WinClean/blob/master/BusinessLogic/SourceControlClient.cs) | Analyser manuellement la sortie JSON de l'API GitHub
+| [Ookii.Dialogs.Wpf](https://www.nuget.org/packages/Ookii.Dialogs.Wpf) | Boîtes de dialogue de tâches et boîte et du navigateur de dossiers | [Presentation layer](https://github.com/5cover/WinClean/tree/master/Presentation) | Appeler l'API Win32 par P/Invoke
+| [System.Management](https://www.nuget.org/packages/System.Management) | API des points de restauration | [RestorePoint.cs](https://github.com/5cover/WinClean/blob/master/DataAccess/RestorePoint.cs) | Appeler l'API de cliché instantané de volume par P/Invoke
+| [Microsoft.PowerShell.SDK](https://www.nuget.org/packages/Microsoft.PowerShell.SDK) | API PowerShell | [PowerShell.cs](https://github.com/5cover/WinClean/blob/master/BusinessLogic/Scripts/Hosts/PowerShell.cs) | Exécuter manuellement PowerShell (et gérer la stratégie d'exécution)
+| [Humanizer](https://www.nuget.org/packages/Humanizer) | Méthodes d'extension ``FormatWith`` et d'humanisation de ``TimeSpan``| Global | Manuellement implémenter ``FormatWith`` et humaniser ``TimeSpan``
+| [WinCopies.WindowsAPICodePack.Shell](https://www.nuget.org/packages/WinCopies.WindowsAPICodePack.Shell) | API Shell pour récupérer les propriétés des fichiers | [ShellFile.cs](https://github.com/5cover/WinClean/blob/master/DataAccess/ShellFile.cs) | Appeler des fonctions de l'API Shell par P/Invoke
