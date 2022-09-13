@@ -12,6 +12,7 @@ Mémoire vive            | 4GB DDR4
 Stockage                | 500 GB SATA HDD, 5400 RPM, MBR partitioned
 Système d'exploitation  | Microsoft Windows 10 Home 64 bits OEM
 Nouvelle installation ? | Oui
+Version de WinClean     | 1.0.0
 
 ### Résultats des tests
 
