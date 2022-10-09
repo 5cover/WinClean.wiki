@@ -1,7 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\locale",
+    "\\locale\\fr-FR"
   ],
-  "SelectedNode": "\\C:\\Users\\Scover\\Source\\Repos\\WinClean.wiki",
+  "SelectedNode": "\\locale\\fr-FR\\_Sidebar.md",
   "PreviewInSolutionExplorer": false
 }

@@ -6,3 +6,4 @@
 ### [Journal](https://github.com/5cover/WinClean/wiki/Journal-fr-FR)
 ### [Scripts](https://github.com/5cover/WinClean/wiki/Scripts-fr-FR)
 ### [Impacts](https://github.com/5cover/WinClean/wiki/Impacts-fr-FR)
+### [Mode console](https://github.com/5cover/WinClean/wiki/Console-mode-fr-FR)
