@@ -1,7 +1,5 @@
 # Guide du débutant
 
-Vous venez d'installer WinClean. Apprenons à l'utiliser.
-
 ## 1. Sélection des scripts
 
 Voici la fenêtre principale de WinClean. C'est la première chose que vous devriez voir lorsque vous exécutez le programme :
@@ -15,7 +13,7 @@ Les scripts sont surlignés en 3 couleurs différentes :
 * ⬛ `Limité` signifie que le script est généralement sûr, mais qu'il peut entraver des fonctionnalités utiles à une minorité d'utilisateurs.
 * 🟥 `Non` signifie que le script n'est conseillé qu'à une minorité d'utilisateurs qui souhaitent une optimisation avancée, en effet il entravera presque certainement des fonctionnalités utiles du système.
 
-Sur la partie droite, vous pouvez voir et modifier les détails du script que vous avez sélectionné.
+Sur la partie droite, vous pouvez voir les détails du script sélectionné.
 
 ## 2. Exécuter des scripts
 
