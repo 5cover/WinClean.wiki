@@ -1,7 +1,5 @@
 ﻿# Getting Started
 
-So, you've just installed WinClean. Let's see how to use it.
-
 ## 1. Selecting scripts
 
 Here's WinClean's main window. It's the first thing that you should see when you run the program:
@@ -15,7 +13,7 @@ Scripts are highlighted in 3 different colors :
 * ⬛ `Limited` means that the script is generally safe, but it may hinder features that are useful for a minority of users.
 * 🟥 `No` means that the script is only advised to a minority of users who want advanced optimization. It will almost certainly hinder useful system features.
 
-On the right part, you can see and edit the details of the script you selected. By default, script code edition is disabled. You can change that in the settings.
+On the right part, you can see the details of the script you selected.
 
 ## 2. Executing scripts
 
@@ -36,7 +34,7 @@ Do you see this window?
 
 ![Cleaning completed](img/CompletedDialog.png)
 
-Yes? Then it means you're done.
+It means you're done.
 
 It's strongly advised that you reboot your computer to see the changes.
 
