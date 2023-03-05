@@ -3,7 +3,6 @@
 ### [Getting started](https://github.com/5cover/WinClean/wiki/Getting-started)
 ### [Tests](https://github.com/5cover/WinClean/wiki/Tests)
 ### [Dependencies](https://github.com/5cover/WinClean/wiki/Dependencies)
-### [Journal](https://github.com/5cover/WinClean/wiki/Journal)
 ### [Scripts](https://github.com/5cover/WinClean/wiki/Scripts)
 ### [Impacts](https://github.com/5cover/WinClean/wiki/Impacts)
 ### [Console mode](https://github.com/5cover/WinClean/wiki/Console-mode)
