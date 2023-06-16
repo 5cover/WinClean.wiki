@@ -8,7 +8,8 @@ Scripts can be scheduled for execution from WinClean's interface.
 
 ### Storage
 
-Script code and metadata are stored in XML files. WinClean deseralizes them. Here's the expected XML structure:
+Script code and metadata are stored in XML files. WinClean deserializes them. Here's the expected XML structure:
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Script>
@@ -16,16 +17,36 @@ Script code and metadata are stored in XML files. WinClean deseralizes them. Her
   <Name xml:lang="fr">FrenchName</Name>
   <Description>EnglishDescription</Description>
   <Description xml:lang="fr">FrenchDescription</Description>
-  <Category>Maintenance/Debloat/Customization</Category>
-  <Recommended>Yes/No/Limited</Recommended>
-  <Host>Cmd/PowerShell/Regedit</Host>
+  <Category>Maintenance/Debloating/Customization</Category>
+  <Recommended>Safe/Dangerous/Limited</Recommended>
   <Impact>Ergonomics/Free storage space/Memory usage/Network usage/Privacy/Performance/Shutdown time/Startup time/Storage speed/Visuals</Impact>
-  <Code>Code</Code>
+  <Versions>>=10.0.0</Versions> <!-- Supported Windows version range in SemVer 2.0.0 standard range syntax (optional). If unspecified, the script considered to support all Windows versions. -->
+  <Code>
+    <Execute Host="Cmd/PowerShell/Regedit">code</Execute> <!-- (optional) -->
+    <Enable Host="Cmd/PowerShell/Regedit">code</Enable> <!-- (optional) -->
+    <Disable Host="Cmd/PowerShell/Regedit">code</Disable> <!-- (optional) -->
+    <Detect Host="Cmd/PowerShell/Regedit">code</Detect> <!-- (optional) -->
+  </Code>
 </Script>
 ```
+
+Element order doesn't matter.
+Unrecognized elements will be ignored.
+Values are case insensitive. ``powershell``, ``PowerShell`` or ``POWERSHELL`` are all valid.
 
 The expected encoding is `UTF-8`.
 The expected value of the ``xml:lang`` attribute is a BCP-47 language tag.
 
+### Effective capacity detection
+
+The code in ``Detect`` is used to detect the capability that was last executed by the script.
+Detection is based on the exit code of the host process.
+| Exit code | Recognized effective capacity |
+| --- | --- |
+| 0 | ``Disable`` |
+| 1 | ``Enable`` |
+| 2 | ``Execute`` |
+| 3 | ``Detect`` |
+| other | None |
 
 

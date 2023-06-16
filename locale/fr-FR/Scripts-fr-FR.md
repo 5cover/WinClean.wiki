@@ -8,7 +8,8 @@ Les scripts peuvent être sélectionnés pour être exécutés à partir de l'in
 
 ### Stockage
 
-Le code de script et les métadonnées sont stockés dans des fichiers XML. WinClean les déséralise. Voici la structure XML attendue :
+Le code de script et les métadonnées sont stockés dans des fichiers XML. WinClean les désérialise. Voici la structure XML attendue :
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Script>
@@ -16,15 +17,36 @@ Le code de script et les métadonnées sont stockés dans des fichiers XML. WinC
   <Name xml:lang="fr">FrenchName</Name>
   <Description>EnglishDescription</Description>
   <Description xml:lang="fr">FrenchDescription</Description>
-  <Category>Maintenance/Debloat/Customization</Category>
-  <Recommended>Yes/No/Limited</Recommended>
-  <Host>Cmd/PowerShell/Regedit</Host>
+  <Category>Maintenance/Debloating/Customization</Category>
+  <Recommended>Safe/Dangerous/Limited</Recommended>
   <Impact>Ergonomics/Free storage space/Memory usage/Network usage/Privacy/Performance/Shutdown time/Startup time/Storage speed/Visuals</Impact>
-  <Code>Code</Code>
+  <Versions>>=10.0.0</Versions> <!-- Plage de versions Windows prise en charge dans la syntaxe de plage standard SemVer 2.0.0 (facultatif). Si non spécifié, le script est considéré comme prenant en charge toutes les versions de Windows. -->
+  <Code>
+    <Execute Host="Cmd/PowerShell/Regedit">code</Execute> <!-- (facultatif) -->
+    <Enable Host="Cmd/PowerShell/Regedit">code</Enable> <!-- (facultatif) -->
+    <Disable Host="Cmd/PowerShell/Regedit">code</Disable> <!-- (facultatif) -->
+    <Detect Host="Cmd/PowerShell/Regedit">code</Detect> <!-- (facultatif) -->
+  </Code>
 </Script>
 ```
 
+L'ordre des éléments n'a pas d'importance.
+Les éléments non reconnus seront ignorés.
+Les valeurs ne sont pas sensibles à la casse. ``powershell``, ``PowerShell`` ou ``POWERSHELL`` sont tous valides.
+
 L'encodage de fichier attendu est ``UTF-8``.
+La valeur attendue de l'attribut ``xml:lang`` est une balise de langue BCP-47.
 
 
+### Détéction de la capacité effective
+
+Le code dans ``Detect`` permet de détecter la capacité dernièrement exécutée par le script.
+La détection s'opère à partir du code de sortie du processus hôte.
+| Code de sortie | Capacité effective reconnue |
+| --- | --- |
+| 0 | ``Disable`` |
+| 1 | ``Enable`` |
+| 2 | ``Execute`` |
+| 3 | ``Detect`` |
+| autre | None |
 
