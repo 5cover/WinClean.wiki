@@ -1,12 +1,12 @@
 # Scripts
 
-### Qu'est-ce qu'un script ?
+## Qu'est-ce qu'un script ?
 
 Les scripts sont des extraits individuels et interchangeables de code de script Batch, PowerShell ou Regedit associés à des métadonnées. Ils peuvent être exécutés pour nettoyer, optimiser ou maintenir le système de manière simple et unique.
 
 Les scripts peuvent être sélectionnés pour être exécutés à partir de l'interface de WinClean.
 
-### Stockage
+## Stockage
 
 Le code de script et les métadonnées sont stockés dans des fichiers XML. WinClean les désérialise. Voici la structure XML attendue :
 
@@ -30,23 +30,32 @@ Le code de script et les métadonnées sont stockés dans des fichiers XML. WinC
 </Script>
 ```
 
-L'ordre des éléments n'a pas d'importance.
-Les éléments non reconnus seront ignorés.
-Les valeurs ne sont pas sensibles à la casse. ``powershell``, ``PowerShell`` ou ``POWERSHELL`` sont tous valides.
+* L'ordre des éléments n'a pas d'importance.
+* Les noms d'éléments sont sensibles à la casse.
+* Les éléments non reconnus seront ignorés.
+* Les valeurs ne sont pas sensibles à la casse. ``powershell``, ``PowerShell`` ou ``POWERSHELL`` sont tous valides.
 
 L'encodage de fichier attendu est ``UTF-8``.
 La valeur attendue de l'attribut ``xml:lang`` est une balise de langue BCP-47.
 
 
-### Détéction de la capacité effective
+## Détection de la capacité effective
 
 Le code dans ``Detect`` permet de détecter la capacité dernièrement exécutée par le script.
 La détection s'opère à partir du code de sortie du processus hôte.
 | Code de sortie | Capacité effective reconnue |
-| --- | --- |
+| - | - |
 | 0 | ``Disable`` |
 | 1 | ``Enable`` |
 | 2 | ``Execute`` |
 | 3 | ``Detect`` |
-| autre | None |
+| autre | aucune |
 
+## Choisir l'hébergeur approprié
+
+### PowerShell
+PowerShell est un langage très puissant, cependant le lancement de l'interpréteur peut prendre beaucoup de temps (plusieurs secondes sur les systèmes bas de gamme). Le meilleur choix pour les opérations complexes.
+### Cmd
+Bien que Batch offre moins de fonctionnalités que PowerShell, la console s'initialise plus rapidement et peut donc être utilisé pour des scripts plus simples qui s'exécutent en quelques secondes ou moins.
+### Regedit
+À utiliser pour les scripts qui effectuent uniquement des modifications de configuration. Il ne s'agit pas d'un véritable langage, mais plutôt d'une liste d'entrées de registre. Il s'exécute presque instantanément.

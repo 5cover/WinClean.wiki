@@ -17,25 +17,25 @@ On the right part, you can see the details of the script you selected.
 
 ## 2. Executing scripts
 
-Firstly, you're prompted to create a restore point:
+Before starting the cleaning process, you can go to System Protection settings to create a restore point.
 
-![Restore point prompt](img/SystemRestorePoint.png)
+![Page 1: access to System Protection settings](img/Page1.png)
 
-Creating a restore point will allow you to restore the changes that are about to be made on the system later on.
+This will allow you to restore the changes that are about to be brought to the system.
 
-Now the scripts you selected before are executing. It may take a long time.
+The scripts you selected are now running. This may take a long time.
 You can check the verification check box to reboot your computer automatically when the operation is complete.
 
-![Scripts are executing](img/ProgressDialog.png)
+![Page 2: execution underway](img/Page2.png)
 
 ## 3. Done
 
 Do you see this window?
 
-![Cleaning completed](img/CompletedDialog.png)
+![Page 3: execution completed](img/Page3.png)
 
-It means you're done.
+It means the cleaning is completed.
 
-It's strongly advised that you reboot your computer to see the changes.
+It's strongly advised that you reboot your computer to apply changes.
 
 Enjoy your debloated Windows experience!
