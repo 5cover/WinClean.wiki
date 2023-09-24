@@ -9,9 +9,9 @@ Voici la fenêtre principale de WinClean. C'est la première chose que vous devr
 Sur la partie gauche, vous pouvez voir les scripts que vous pouvez sélectionner pour nettoyer le système.
 
 Les scripts sont surlignés en 3 couleurs :
-* 🟩 `Oui` signifie que le script est sûr pour quasiment tous les utilisateurs.
+* 🟩 `Sûr` signifie que le script est sûr pour quasiment tous les utilisateurs.
 * ⬛ `Limité` signifie que le script est généralement sûr, mais qu'il peut entraver des fonctionnalités utiles à une minorité d'utilisateurs.
-* 🟥 `Non` signifie que le script est destiné à une minorité d'utilisateurs souhaitant une optimisation avancée, car celui-ci entravera probablement des fonctionnalités utiles du système.
+* 🟥 `Dangereux` signifie que le script est destiné à une minorité d'utilisateurs souhaitant une optimisation avancée, car celui-ci entravera probablement des fonctionnalités utiles du système.
 
 Sur la partie droite, vous pouvez voir les détails du script sélectionné.
 

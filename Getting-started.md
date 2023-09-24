@@ -9,9 +9,9 @@ Here's WinClean's main window. It's the first thing that you should see when you
 On the left part you can see a list of check boxes. Those are the scripts you can select to clean the system.
 
 Scripts are highlighted in 3 colors :
-* 🟩 `Yes` means that the script is safe for virtually every user.
+* 🟩 `Safe` means that the script is safe for virtually every user.
 * ⬛ `Limited` means that the script is generally safe, but it may hinder features that are useful for a minority of users.
-* 🟥 `No` means that the script is destined for a minority of users who want advanced optimization, as it will probably hinder useful system features.
+* 🟥 `Dangerous` means that the script is destined for a minority of users who want advanced optimization, as it will probably hinder useful system features.
 
 On the right part, you can see the details of the selected script.
 
