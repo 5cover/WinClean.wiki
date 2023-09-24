@@ -1,17 +1,17 @@
 # Prise en main
 
-## 1. Sélection des scripts
+## 1. Sélectionner des scripts
 
-Voici la fenêtre principale de WinClean. C'est la première chose que vous devriez voir lorsque vous exécutez le programme :
+Voici la fenêtre principale de WinClean. C'est la première chose que vous devriez voir lorsque vous démarrez l'application :
 
 ![Fenêtre principale](locale/fr-FR/img/MainWindow.png)
 
 Sur la partie gauche, vous pouvez voir les scripts que vous pouvez sélectionner pour nettoyer le système.
 
-Les scripts sont surlignés en 3 couleurs différentes :
-* 🟩 `Oui` signifie que le script est sûr et conseillé pour n'importe quel utilisateur.
+Les scripts sont surlignés en 3 couleurs :
+* 🟩 `Oui` signifie que le script est sûr pour quasiment tous les utilisateurs.
 * ⬛ `Limité` signifie que le script est généralement sûr, mais qu'il peut entraver des fonctionnalités utiles à une minorité d'utilisateurs.
-* 🟥 `Non` signifie que le script n'est conseillé qu'à une minorité d'utilisateurs qui souhaitent une optimisation avancée, car celui-ci entravera probablement des fonctionnalités utiles du système.
+* 🟥 `Non` signifie que le script est destiné à une minorité d'utilisateurs souhaitant une optimisation avancée, car celui-ci entravera probablement des fonctionnalités utiles du système.
 
 Sur la partie droite, vous pouvez voir les détails du script sélectionné.
 
@@ -28,9 +28,9 @@ Vous pouvez cocher la case de vérification pour redémarrer automatiquement vot
 
 ![Page 2: exécution en cours](locale/fr-FR/img/Page2.png)
 
-## 3. Terminé
+## 3. Nettoyage terminé
 
-Voyez-vous cette fenêtre ?
+Voyez-vous cette fenêtre ?
 
 ![Page 3: exécution terminée](locale/fr-FR/img/Page3.png)
 

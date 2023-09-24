@@ -1,21 +1,21 @@
 ﻿# Getting Started
 
-## 1. Selecting scripts
+## 1. Select scripts
 
-Here's WinClean's main window. It's the first thing that you should see when you run the program:
+Here's WinClean's main window. It's the first thing that you should see when you start the application:
 
 ![Main window](img/MainWindow.png)
 
-On the left part you can see a list of check boxes. Those are the scripts you can check to clean the system.
+On the left part you can see a list of check boxes. Those are the scripts you can select to clean the system.
 
-Scripts are highlighted in 3 different colors :
-* 🟩 `Yes` means that the script is safe and advised for literally any user.
+Scripts are highlighted in 3 colors :
+* 🟩 `Yes` means that the script is safe for virtually every user.
 * ⬛ `Limited` means that the script is generally safe, but it may hinder features that are useful for a minority of users.
-* 🟥 `No` means that the script is only advised to a minority of users who want advanced optimization. It will almost certainly hinder useful system features.
+* 🟥 `No` means that the script is destined for a minority of users who want advanced optimization, as it will probably hinder useful system features.
 
-On the right part, you can see the details of the script you selected.
+On the right part, you can see the details of the selected script.
 
-## 2. Executing scripts
+## 2. Execute scripts
 
 Before starting the cleaning process, you can go to System Protection settings to create a restore point.
 
@@ -28,7 +28,7 @@ You can check the verification check box to reboot your computer automatically w
 
 ![Page 2: execution underway](img/Page2.png)
 
-## 3. Done
+## 3. Cleaning completed
 
 Do you see this window?
 
