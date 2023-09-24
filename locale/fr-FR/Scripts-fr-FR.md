@@ -56,6 +56,6 @@ La détection s'opère à partir du code de sortie du processus hôte.
 ### PowerShell
 PowerShell est un langage très puissant, cependant le lancement de l'interpréteur peut prendre beaucoup de temps (plusieurs secondes sur les systèmes bas de gamme). Le meilleur choix pour les opérations complexes.
 ### Cmd
-Bien que Batch offre moins de fonctionnalités que PowerShell, la console s'initialise plus rapidement et peut donc être utilisé pour des scripts plus simples qui s'exécutent en quelques secondes ou moins.
+Bien que Batch offre moins de fonctionnalités que PowerShell, la console s'initialise plus rapidement et peut donc être utilisée pour des scripts plus simples qui s'exécutent en quelques secondes ou moins.
 ### Regedit
 À utiliser pour les scripts qui effectuent uniquement des modifications de configuration. Il ne s'agit pas d'un véritable langage, mais plutôt d'une liste d'entrées de registre. Il s'exécute presque instantanément.
