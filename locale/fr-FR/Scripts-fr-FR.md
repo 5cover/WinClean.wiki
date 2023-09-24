@@ -51,7 +51,7 @@ La détection s'opère à partir du code de sortie du processus hôte.
 | 3 | ``Detect`` |
 | autre | aucune |
 
-## Choisir l'hébergeur approprié
+## Choisir l'hôte approprié
 
 ### PowerShell
 PowerShell est un langage très puissant, cependant le lancement de l'interpréteur peut prendre beaucoup de temps (plusieurs secondes sur les systèmes bas de gamme). Le meilleur choix pour les opérations complexes.
