@@ -22,10 +22,11 @@ Le code de script et les métadonnées sont stockés dans des fichiers XML. WinC
   <Impact>Ergonomics/Free storage space/Memory usage/Network usage/Privacy/Performance/Shutdown time/Startup time/Storage speed/Visuals</Impact>
   <Versions>>=10.0.0</Versions> <!-- Plage de versions Windows prise en charge dans la syntaxe de plage standard SemVer 2.0.0 (facultatif). Si non spécifié, le script est considéré comme prenant en charge toutes les versions de Windows. -->
   <Code>
-    <Execute Host="Cmd/PowerShell/Regedit">code</Execute> <!-- (facultatif) -->
-    <Enable Host="Cmd/PowerShell/Regedit">code</Enable> <!-- (facultatif) -->
-    <Disable Host="Cmd/PowerShell/Regedit">code</Disable> <!-- (facultatif) -->
-    <Detect Host="Cmd/PowerShell/Regedit">code</Detect> <!-- (facultatif) -->
+    <Execute Host="Cmd/PowerShell/Regedit">code</Execute>
+    <Enable Host="Cmd/PowerShell/Regedit">code</Enable>
+    <Disable Host="Cmd/PowerShell/Regedit">code</Disable>
+    <Detect Host="Cmd/PowerShell/Regedit">code</Detect> <!-- Facultatif -->
+    <!-- Soit Execute ou Enable+Disable -->
   </Code>
 </Script>
 ```
@@ -59,3 +60,6 @@ PowerShell est un langage très puissant, cependant le lancement de l'interprét
 Bien que Batch offre moins de fonctionnalités que PowerShell, la console s'initialise plus rapidement et peut donc être utilisée pour des scripts plus simples qui s'exécutent en quelques secondes ou moins.
 ### Regedit
 À utiliser pour les scripts qui effectuent uniquement des modifications de configuration. Il ne s'agit pas d'un véritable langage, mais plutôt d'une liste d'entrées de registre. Il s'exécute presque instantanément.
+
+## Réutilisation de code externe
+Les codes de certains scripts n'ont pas été écrits par le propriétaire de ce dépôt. Lorsque c'est le cas, et qu'une licence est disponible, des liens vers le code source original et vers sa licence associée sont inclus en commentaire dans ledit code source.

@@ -22,10 +22,11 @@ Script code and metadata are stored in XML files. WinClean deserializes them. He
   <Impact>Ergonomics/Free storage space/Memory usage/Network usage/Privacy/Performance/Shutdown time/Startup time/Storage speed/Visuals</Impact>
   <Versions>>=10.0.0</Versions> <!-- Supported Windows version range in SemVer 2.0.0 standard range syntax (optional). If unspecified, the script considered to support all Windows versions. -->
   <Code>
-    <Execute Host="Cmd/PowerShell/Regedit">code</Execute> <!-- (optional) -->
-    <Enable Host="Cmd/PowerShell/Regedit">code</Enable> <!-- (optional) -->
-    <Disable Host="Cmd/PowerShell/Regedit">code</Disable> <!-- (optional) -->
-    <Detect Host="Cmd/PowerShell/Regedit">code</Detect> <!-- (optional) -->
+    <Execute Host="Cmd/PowerShell/Regedit">code</Execute>
+    <Enable Host="Cmd/PowerShell/Regedit">code</Enable>
+    <Disable Host="Cmd/PowerShell/Regedit">code</Disable>
+    <Detect Host="Cmd/PowerShell/Regedit">code</Detect> <!-- Optional -->
+    <!-- Either Execute or Enable+Disable -->
   </Code>
 </Script>
 ```
@@ -58,3 +59,6 @@ PowerShell is a very powerful language, however the intepreter may take signific
 While Batch offers less features than PowerShell, the console initializes quicker and can therefore be used for simpler scripts that execute in a few seconds or less.
 ### Regedit
 Use it for scripts that only perform configuration changes. It's not an actual scripting language, but rather a list of registry entries. It executes almost instantly.
+
+## External code reuse
+The codes for some scripts have not been written by the owner of this repository. When this is the case, and a license is available, links to the original source code and to its associated license are included as comments in said source code.
