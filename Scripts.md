@@ -61,4 +61,4 @@ While Batch offers less features than PowerShell, the console initializes quicke
 Use it for scripts that only perform configuration changes. It's not an actual scripting language, but rather a list of registry entries. It executes almost instantly.
 
 ## External code reuse
-The codes for some scripts have not been written by the owner of this repository. When this is the case, and a license is available, links to the original source code and to its associated license are included as comments in said source code.
+The codes for some scripts have not been written by the owner of this repository. When this is the case, and when a license is available, links to the original source code and to its associated license are included as comments, either in said source code or at the beginning of the file.
