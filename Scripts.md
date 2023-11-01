@@ -39,7 +39,7 @@ Script code and metadata are stored in XML files. WinClean deserializes them. He
 The expected encoding is `UTF-8`.
 The expected value of the ``xml:lang`` attribute is a BCP-47 language tag.
 
-## Effective capacity detection
+## Effective capability detection
 
 The code in ``Detect`` is used to detect the capability that was last executed by the script.
 Detection is based on the exit code of the host process.
