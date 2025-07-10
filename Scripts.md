@@ -41,7 +41,7 @@ The expected value of the ``xml:lang`` attribute is a BCP-47 language tag.
 
 ## Effective capability detection
 
-The code in ``Detect`` is used to detect the capability that was last executed by the script.
+The code in ``Detect`` is used to detect the capability that was last executed by the script and currently effective on the system.
 Detection is based on the exit code of the host process.
 | Exit code | Recognized effective capacity |
 | - | - |
